@@ -1,0 +1,29 @@
+student={
+    "name":"miles",
+    "age": 45,
+    "email":"miles@gmail.com"
+}
+print(type(student))
+print(student)
+
+student["phone"]="076543278"
+print(student)
+
+student=[student]
+print(student)
+student.update({"name":"mile yans",
+    "age": 43,
+    "email":"miles@gmail.com"})
+print(student)
+
+
+
+
+
+
+
+
+
+
+
+9
